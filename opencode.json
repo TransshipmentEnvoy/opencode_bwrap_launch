@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permission": {
+    "read": {
+      "*": "allow",
+      "opencode/secrets.env": "ask",
+      "opencode/proxy.env": "ask",
+      "opencode/mounts.env": "ask"
+    }
+  }
+}

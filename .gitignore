@@ -1,0 +1,5 @@
+/ws
+/playground
+/opencode/secrets.env
+/opencode/proxy.env
+/opencode/mounts.env
